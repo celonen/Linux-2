@@ -57,6 +57,7 @@ d) Start 3 pings in the background:
 
 e) Kill all pings by using pkill ping:
 
+
 ## 3. Theory questions
 
 a)
@@ -64,6 +65,7 @@ a)
 b)
 
 c)
+
 
 ## Glossary
 Fill in this table by either copying this into your own markdown file, or paste it into a spreadsheet if you feel that is easier to work with.
