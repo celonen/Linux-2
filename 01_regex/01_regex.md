@@ -23,9 +23,8 @@ head passwd | grep -E '^[a-z]+'
 head passwd | grep -E '[^a-z]+'  
 ```
 
-### /etc
-directory for system config files -> applies to all users in the system
+`/etc` is the directory for system config files -> applies to all users in the system
 
-ex:
+Ex: 
 
 `/etc/passwd` contains info about users
