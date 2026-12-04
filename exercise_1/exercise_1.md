@@ -191,6 +191,8 @@ ping qwant.com &
 ping startpage.com &
 ```
 
+or `ping -c 3 duckduckgo.com &`
+
 e) Kill all pings by using `pkill ping`:
 
 `pkill -9 <process name>` or `pkill -u myuser <process name>` 
