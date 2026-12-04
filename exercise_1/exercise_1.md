@@ -231,7 +231,7 @@ c) Use less with -R flag to open boot.log with correct color coding. If the file
 `sudo less -R boot.log-20261123` <- This needs to be an actual log date
 
 | **Command** | **Explanation** |
-| :--- | ---: |
+| :--- | :--- |
 | j or ? | down 1 line |
 | k or ?	 | up 1 line |
 | f or ctrl+f or space | forward one window |
@@ -311,7 +311,7 @@ g) journald forwards the messages to rsyslog that writes them to these log files
 
 - /var/log/messages
 - /var/log/secure
-* /var/log/cron
+- /var/log/cron
 
 Cross check to see if you can find the logs in `journalctl` and in the various log files.
 
