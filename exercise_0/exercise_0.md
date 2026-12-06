@@ -175,5 +175,5 @@ Fill in this table by either copying this into your own markdown file, or paste 
 | regex anchor | matches a specific position in text—like the start or end of a string, line, or word |	
 | regex character class | defines a set of characters, any one of which can occur in an input string for a match to succeed |
 | regex grouping | puts part of a regular expression pattern inside parentheses () so it acts as a single unit |	
-| regex alternation | the "OR" operator in regular expressions, written with (|) pipe |
+| regex alternation | the "OR" operator in regular expressions, written with pipe |
 | protocol | Network protocols define rules, procedures, and formats for data exchange on networks |	
