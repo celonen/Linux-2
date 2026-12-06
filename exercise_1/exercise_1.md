@@ -322,30 +322,30 @@ Cross check to see if you can find the logs in `journalctl` and in the various l
 Fill in this table by either copying this into your own markdown file, or paste it into a spreadsheet if you feel that is easier to work with.
 
 | **Terminology** | **Explanation** |
-| :--- | ---: |
-| log |  |	
-| process |  |	
-| nohup |  |	
-| thread |  |	
-| jobs |  |	
-| ctrl+z |  |	
-| ctrl+c |  |	
-| foreground process |  |	
-| background process |  |	
-| /proc |  |	
-| ps | 	|
-| pstree |  |	
-| kill |  |
-| lsof |  |	
-| nice |  |	
-| signals |  |	
-| SIGTERM |  |	
-| SIGKILL |  |	
-| SIGINT |  |	
-| SIGHUP |  |	
-| fork() |  |	
-| exec() |  |	
-| wait() |  |	
-| exit() |  |	
-| zombie process |  |
-| log level |  |
+| :--- | :--- |
+| log | the log directory is a centralized location where the operating system and applications store log files |	
+| process | a running program tracked by the Linux kernel with its own Process ID [PID] |	
+| nohup | (short for no hang up) command in Linux allows a process to continue running even after the user has logged out or the terminal is closed |	
+| thread | a single sequence stream within a process and is called a lightweight process because it is smaller and faster |	
+| jobs | a unit of work tracked by your shell and given a local job number [1] |	
+| ctrl+z | pauses a running process and sends it to the background, it can be resumed at a later pooint |	
+| ctrl+c | terminates a running process in the terminal |	
+| foreground process | the fg command is used to bring a background job to the foreground. It allows you to interact with the process directly |	
+| background process | the bg command is used to resume a suspended job and run it in the background |	
+| /proc | the /proc file system is a virtual file system in Linux that provides an interface to kernel data structures |	
+| ps | the ps command is used to display information about currently running processes |
+| pstree | the pstree command displays running processes as a tree structure |	
+| kill | the kill command is used to send signals to processes in order to control their execution |
+| lsof | the lsof command stands for List Open Files. It lists files that are currently opened and the processes that are using them |	
+| nice |  the nice and renice commands are used to manage process priorities, controlling how much CPU time each process receives |	
+| signals | a message or notification issued to your program by the operating system or another application |	
+| SIGTERM | the default signal sent by the kill command. It’s designed to be a gentle request asking the process to terminate gracefully |	
+| SIGKILL | the nuclear option for terminating a process. SIGKILL is used as a last resort when a process is unresponsive to SIGTERM or when you need to stop a process immediately without any delay |	
+| SIGINT | SIGINT is the signal sent when we press Ctrl+C. The default action is to terminate the process |	
+| SIGHUP | SIGHUP "signal hang up" is a signal sent to a process when its controlling terminal is closed. It was originally designed for modem-based terminals — when the phone line dropped (hung up). |	
+| fork() | a system call that creates a new process by duplicating the calling process. The new process is referred to as the child process |	
+| exec() | the exec command is a shell built-in used to replace the current shell with another command |	
+| wait() | the wait command is a shell builtin that pauses script execution until a specific background process, or all running child processes, have finished |	
+| exit() | the 'exit' command is used to exit the current shell session |	
+| zombie process | a zombie process is when a child process terminates but remains in the process table because its parent has not picked up its exit status |
+| log level | labels that indicate the severity or urgency of a log entry with numerical values [0-7] |
