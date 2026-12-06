@@ -14,7 +14,7 @@
 
 `awk -F, 'NR<10 {print $2, $10, $4}' Pokemons.csv` 
 
-### Seperate data with tab instead of commas for more visibility:
+### Seperate data with <tab> instead of <commas> for more visibility:
 
 `awk -F, 'NR<10 {print $2"," $10 "," $4}' Pokemons.csv | column -t -s,`
 
