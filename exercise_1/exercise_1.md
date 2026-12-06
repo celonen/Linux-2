@@ -336,6 +336,8 @@ Fill in this table by either copying this into your own markdown file, or paste 
 | ps | the ps command is used to display information about currently running processes |
 | pstree | the pstree command displays running processes as a tree structure |	
 | kill | the kill command is used to send signals to processes in order to control their execution |
+| journald | is the built-in logging service in systemd that collects, indexes, and stores log messages from the Linux kernel, system services, and applications in a structured binary format |
+| journalctl | a Linux command used to view and manage system logs maintained by the systemd-journald service |
 | lsof | the lsof command stands for List Open Files. It lists files that are currently opened and the processes that are using them |	
 | nice |  the nice and renice commands are used to manage process priorities, controlling how much CPU time each process receives |	
 | signals | a message or notification issued to your program by the operating system or another application |	
