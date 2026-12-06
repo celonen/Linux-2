@@ -1,5 +1,5 @@
 # Exercise 0 - Tools for data processing
-This exercise practises regular expressions and awk, so that I can process various files in Linux. I'll focus on the `/etc` directory, which stores system-wide configurations files. These files control the behavior of the operating system, services and installed softwares.
+This exercise practises regular expressions and awk to process various files in Linux. I'll focus on the `/etc` directory, which stores system-wide configurations files. These files control the behavior of the operating system, services and installed softwares.
 
 The purpose of this exercise is to learn the neccessary tools to search and process text files in Linux.
 
@@ -163,17 +163,17 @@ Fill in this table by either copying this into your own markdown file, or paste 
 
 | **Terminology** | **Explanation** |
 | :--- | ---: |
-| awk |  |	
-| gawk |  |	
-| pattern { action} |  |	
-| regex |  |	
-| grep -E |  |	
-| /etc |  |	
-| /etc/passwd |  |	
-| /etc/shadow |  |	
-| regex quantifier |  |	
-| regex anchor |  |	
-| regex character class |  |
-| regex grouping |  |	
-| regex alternation |  |
-| protocol |  |	
+| awk | scripting language designed for text processing, used for data extraction and as a reporting tool |	
+| gawk | the gawk command in Linux is a pattern scanning and processing language |	
+| pattern { action} | rule syntax where a pattern checks for a match in input data, and the action inside { ... } |	
+| regex | short for regular expression, is a sequence of characters that defines a search pattern in text |	
+| grep -E | search for specific words, phrases, or text patterns inside files. -E search for multiple patterns at once |	
+| /etc | "et cetera" folder in the root directory |	
+| /etc/passwd | a plain-text database for accounts stored locally on the system |	
+| /etc/shadow | a system file that stores hashed passwords and password aging information for each user account on a Linux system |	
+| regex quantifier | a symbol or syntax placed after a character, group, or character class that specifies how many times that preceding element must repeat for a match |	
+| regex anchor | matches a specific position in text—like the start or end of a string, line, or word |	
+| regex character class | defines a set of characters, any one of which can occur in an input string for a match to succeed |
+| regex grouping | puts part of a regular expression pattern inside parentheses () so it acts as a single unit |	
+| regex alternation | the "OR" operator in regular expressions, written with a vertical bar (|) |
+| protocol | Network protocols define rules, procedures, and formats for data exchange on networks |	
