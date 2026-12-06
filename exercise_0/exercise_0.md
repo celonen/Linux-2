@@ -162,7 +162,7 @@ bib      $y$j9T$pbfrLv19BApMmIwSawtCM1$j1ZCmHhLsmSkB0FXXMefQhk/f1v1OO1zfxJlEuJXm
 Fill in this table by either copying this into your own markdown file, or paste it into a spreadsheet.
 
 | **Terminology** | **Explanation** |
-| :--- | ---: |
+| :--- | :--- |
 | awk | scripting language designed for text processing, used for data extraction and as a reporting tool |	
 | gawk | the gawk command in Linux is a pattern scanning and processing language |	
 | pattern { action} | rule syntax where a pattern checks for a match in input data, and the action inside { ... } |	
